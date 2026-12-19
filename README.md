@@ -10,7 +10,7 @@ AssetSwap puts your real product (a 3D render, packshot or product photo) into a
 
 ## Get started
 
-1. **Download** [`AssetSwap.json`](example_workflows/AssetSwap.json) and drag it into ComfyUI, or drag in [the image with the workflow embedded](downloads/AssetSwap_drag_into_ComfyUI.png).
+1. **Download** [`AssetSwap.json`](https://github.com/joanneseto/comfyui-assetswap/releases/latest/download/AssetSwap.json) from the [latest release](https://github.com/joanneseto/comfyui-assetswap/releases/latest) and drag it into ComfyUI, or drag in [the image with the workflow embedded](downloads/AssetSwap_drag_into_ComfyUI.png).
 2. **Install** the 4 node packs and 7 models: see **[HOW_TO.md](HOW_TO.md)**.
 3. **Copy** the [example images](examples/) into `ComfyUI/input/` and press **Run**.
 
