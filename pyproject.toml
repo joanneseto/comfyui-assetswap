@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-assetswap"
+description = "AssetSwap: put your real product (3D render, packshot, photo) into an AI image without regenerating it. Text-prompt occlusion, LaMa clean plate, masked seam blend, hand re-grip loop. Includes the AssetSwap Match Light node."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/joanneseto/comfyui-assetswap"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "AssetSwap"
+Icon = ""
